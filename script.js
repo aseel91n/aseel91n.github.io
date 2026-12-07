@@ -812,37 +812,11 @@ const portfolioTranslations = [
         "تطبيق إنتاجية مصمم لتنظيم المهام اليومية وإدارة الأهداف وبناء روتين يومي أكثر تنظيمًا، من خلال واجهة بسيطة وسهلة الاستخدام."
     ],
 
-    [
-        "#projects .project-card:nth-of-type(2) .project-link",
-        "Project Details — Coming Soon",
-        "تفاصيل المشروع — قريبًا"
-    ],
-
-    // Network Infrastructure Lab
-
-    [
-        "#projects .project-card:nth-of-type(3) .project-number",
-        "PROJECT / 02",
-        "المشروع / 02"
-    ],
-
-    [
-        "#projects .project-card:nth-of-type(3) .project-category",
-        "Networking & Cybersecurity",
-        "الشبكات والأمن السيبراني"
-    ],
-
-    [
-        "#projects .project-card:nth-of-type(3) .project-description",
-        "A practical networking project focused on designing network topologies, configuring routers, and establishing connectivity using Cisco Packet Tracer.",
-        "مشروع عملي يركز على تصميم البنية التحتية للشبكات، وإعداد أجهزة التوجيه، وتحقيق الاتصال بين الأجهزة باستخدام Cisco Packet Tracer."
-    ],
-
-    [
-        "#projects .project-card:nth-of-type(3) .project-link",
-        "Project Details — Coming Soon",
-        "تفاصيل المشروع — قريبًا"
-    ],
+   [
+    "#projects .project-card:nth-of-type(2) .project-link",
+    "Launch Bloom Planner ↗",
+    "فتح تطبيق بلوم ↗"
+],
 
 
 
