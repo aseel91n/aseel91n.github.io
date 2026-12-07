@@ -2496,3 +2496,18 @@ html[lang="ar"] .project-content {
 .contact-card .contact-arrow {
     display: none;
 }
+
+/* Fix navbar button alignment */
+
+#theme-toggle,
+#language-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transform: none !important;
+}
+
+#theme-toggle svg {
+    display: block;
+    flex-shrink: 0;
+}
