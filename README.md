@@ -8,6 +8,8 @@ I'm Aseel Nassir Alalmaie, a cybersecurity student passionate about security ope
 
 [Explore My Portfolio](https://aseel91n.github.io/)
 
+![Portfolio Preview](assets/portfolio-preview.png)
+
 ## ✨ Features
 
 - Modern and responsive design
